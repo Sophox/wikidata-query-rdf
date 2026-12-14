@@ -1,3 +1,10 @@
+> [!IMPORTANT]
+> **This repository is archived.** It was Sophox's fork of Wikimedia's [Wikidata Query Service](https://www.mediawiki.org/wiki/Wikidata_Query_Service)
+> (Blazegraph). [Sophox](https://sophox.org/) now runs on [QLever](https://github.com/ad-freiburg/qlever) with Rust code that lives in
+> [Sophox/sophox](https://github.com/Sophox/sophox) (see its `docs/design.md` for what was kept and what was dropped).
+> The fork's extras (`SERVICE wikibase:tabular`, the Overpass integration, the Sophox-specific Blazegraph changes) were not carried over.
+> The code here is the last Blazegraph-era state; upstream is at [Wikimedia's Gerrit](https://gerrit.wikimedia.org/r/plugins/gitiles/wikidata/query/rdf).
+
 Wikibase RDF Query
 ==================
 
